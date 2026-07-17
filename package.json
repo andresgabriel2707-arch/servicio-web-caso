@@ -1,0 +1,14 @@
+{
+  "name": "servicio-auth",
+  "version": "1.0.0",
+  "description": "Servicio web simple de registro e inicio de sesión con base de datos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.22.6"
+  }
+}
